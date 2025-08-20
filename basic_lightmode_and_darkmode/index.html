@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light & Darkmode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+  <h1>Light & Darkmode</h1>
+  <label class="switch">
+    <input type="checkbox" id="themeToggle" onclick="toggleTheme()">
+    <span class="slider"></span>
+  </label>
+
+  <script>
+    function toggleTheme(){
+      const body = document.body;
+
+      if (body.classList.contains('light-mode')){
+        body.classList.remove('light-mode');
+        body.classList.add('dark-mode');
+      } else {
+        body.classList.remove('dark-mode');
+        body.classList.add('light-mode');
+      }
+    }
+  </script>
+</body>
+</html>
